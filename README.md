@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Avari Anshika — Personal Portfolio
 
 A responsive, single-page personal portfolio for Avari Anshika, a second-year B.Tech Computer Science and Engineering student at Mahatma Gandhi Institute of Technology. It introduces her academic background, current programming skills, first project in progress, and professional social profiles.
@@ -67,3 +68,7 @@ Do not add private contact details to a public portfolio unless you intentionall
 6. Vercel will provide a deployment URL after a successful deployment.
 
 The website has not been represented as deployed; publish it using one of the steps above to receive a genuine live URL.
+=======
+# my-portfolio
+this is a portfolio
+>>>>>>> b8cf91e37e6115a49492531959efb1088278632b
